@@ -1,9 +1,10 @@
-10 stories
-3 story lobby
-7 conference rooms
-scale 1px = 1 inch
+<h2> Overview </h2>
+10 stories <br>
+3 story lobby <br>
+7 conference rooms <br>
+scale 1px = 1 inch <Br>
 
-Footprint:
+<h2> Footprint: </h2>
 Lobby/Room 30ft x 30ft
 Elevator 10ft x 10ft
 
