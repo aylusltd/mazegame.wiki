@@ -2,7 +2,7 @@
 10 stories <br>
 3 story lobby <br>
 7 conference rooms <br>
-scale 1px = 1 inch <Br>
+scale 1px = 1/2 inch <Br>
 
 <h2> Footprint: </h2>
 Lobby/Room 30ft x 30ft <br>
