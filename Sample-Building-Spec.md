@@ -5,17 +5,17 @@
 scale 1px = 1 inch <Br>
 
 <h2> Footprint: </h2>
-Lobby/Room 30ft x 30ft
-Elevator 10ft x 10ft
+Lobby/Room 30ft x 30ft <br>
+Elevator 10ft x 10ft <br>
+<br>
+Story height 11ft <br>
 
-Story height 11ft
-
-Skybox
-Footprint 100 ft x 100 ft
-Height 150 ft
-Hi-res 360 pano
-Floor texture - grass & paving?
-ceiling texture - sky w/clouds
+<h2>Skybox</h2>
+Footprint 100 ft x 100 ft <br>
+Height 150 ft<br>
+Hi-res 360 pano<br>
+Floor texture - martian soil<br>
+ceiling texture - martian sky<br>
 
 On Mars
 https://upload.wikimedia.org/wikipedia/commons/f/f9/MarsPanoramaa.jpg
